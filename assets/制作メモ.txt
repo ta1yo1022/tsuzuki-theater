@@ -1,0 +1,15 @@
+ASSET 1
+Use case: product-mockup.
+Asset type: transparent toy sprite atlas for a Japanese picture-book play prototype.
+Create ONE image, exactly 1536 by 1024 pixels. Divide it mathematically into an invisible grid of exactly 3 columns and 2 rows, six equal square 512 by 512 cells. One toy centered within each cell, generous transparent padding, no overlap or crossing cell boundaries. Top row left-to-right: red wooden rabbit; yellow wooden bear; turquoise wooden crocodile. Bottom row left-to-right: blue small wooden bus; coral wooden bird; cream wooden snow fairy. Exactly these six objects.
+Style: warm handcrafted wooden cutout miniature toy product photography, charming, high quality, clean front three-quarter view, consistent scale, warm wood grain, rounded cut edges, tiny contact shadows.
+These are original generic sample toys, NOT actual branded Glico products. No packaging. No logos. No letters or text. No grid lines or cell borders. Background must be genuinely transparent with preserved alpha. Each toy fully visible, isolated, clean edge, with ample margin inside its exact grid cell.
+
+ASSET 2
+Use case: illustration-story.
+Asset type: three-scene background atlas for a Japanese picture-book play prototype.
+Create ONE wide landscape image exactly 1536 by 1024 pixels. It consists of exactly three equal VERTICAL columns meeting cleanly at x=512 and x=1024. Each column is an independent complete landscape scene, filling its own full column edge-to-edge. No gutters, no decorative frames, no panel borders. Equal width panels required for CSS background positions.
+Left column: cheerful sunny picnic park, clear blue sky, soft clouds, warm sunshine, bright green lawn, leafy trees at the edges.
+Middle column: rainy park, light blue sky, gentle rain streaks, blue puddles, green lawn, wet tree leaves at edges.
+Right column: deep navy starry sky over a grassy hill, tiny warm yellow stars, gentle dreamy night atmosphere.
+Style: charming paper-cut picture-book illustration, crisp shapes, layered paper texture, saturated red-yellow-blue-green palette coordinated with painted wooden toys, warm premium playful atmosphere. Keep center and lower foreground of EACH panel open and uncluttered for placing toy characters. No people, animals, toys, letters, logos, watermark, or captions. The landscapes should read fully within their own equal column.
